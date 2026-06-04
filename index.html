@@ -1,0 +1,213 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Floricultura Flor do Campo</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background:#f8f8f8;
+    color:#333;
+}
+
+header{
+    background:#2e7d32;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+}
+
+.slider{
+    height:500px;
+    position:relative;
+    overflow:hidden;
+}
+
+.slide{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background-size:cover;
+    background-position:center;
+    opacity:0;
+    animation:slideShow 15s infinite;
+}
+
+.slide:nth-child(1){
+    background-image:url('https://images.unsplash.com/photo-1490750967868-88aa4486c946');
+}
+
+.slide:nth-child(2){
+    background-image:url('https://images.unsplash.com/photo-1468327768560-75b778cbb551');
+    animation-delay:5s;
+}
+
+.slide:nth-child(3){
+    background-image:url('https://images.unsplash.com/photo-1525310072745-f49212b5ac6d');
+    animation-delay:10s;
+}
+
+@keyframes slideShow{
+    0%{opacity:0;}
+    10%{opacity:1;}
+    30%{opacity:1;}
+    40%{opacity:0;}
+    100%{opacity:0;}
+}
+
+.hero{
+    padding:60px 20px;
+    text-align:center;
+    background:white;
+}
+
+.hero h2{
+    color:#2e7d32;
+    margin-bottom:15px;
+}
+
+.produtos{
+    padding:60px 20px;
+}
+
+.produtos h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.card{
+    background:white;
+    width:280px;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:15px;
+}
+
+.card p{
+    padding:0 15px 15px;
+}
+
+.contato{
+    background:#2e7d32;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.botao{
+    display:inline-block;
+    background:#25D366;
+    color:white;
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:8px;
+    margin-top:15px;
+}
+
+footer{
+    background:#1b5e20;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Floricultura Flor do Campo</h1>
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#contato">Contato</a>
+    </nav>
+</header>
+
+<section class="slider">
+    <div class="slide"></div>
+    <div class="slide"></div>
+    <div class="slide"></div>
+</section>
+
+<section class="hero" id="sobre">
+    <h2>Flores que transformam momentos</h2>
+    <p>
+        Buquês, arranjos, flores naturais e presentes especiais
+        para aniversários, casamentos, datas comemorativas e muito mais.
+    </p>
+</section>
+
+<section class="produtos" id="produtos">
+    <h2>Nossos Produtos</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1561181286-d3fee7d55364">
+            <h3>Buquês</h3>
+            <p>Flores selecionadas para momentos especiais.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102">
+            <h3>Arranjos</h3>
+            <p>Arranjos elegantes para presentes e eventos.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1526045478516-99145907023c">
+            <h3>Decoração</h3>
+            <p>Flores para festas, casamentos e empresas.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="contato" id="contato">
+    <h2>Entre em Contato</h2>
+    <p>Floricultura Flor do Campo De Mattos e Cia LTDA</p>
+
+    <a href="https://wa.me/5500000000000" class="botao">
+        Falar no WhatsApp
+    </a>
+</section>
+
+<footer>
+    © 2026 Floricultura Flor do Campo - Todos os Direitos Reservados
+</footer>
+
+</body>
+</html>
+```
